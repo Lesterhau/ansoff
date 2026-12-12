@@ -1,0 +1,57 @@
+ANSOFF LICENCE
+Version 1.5, 2026
+
+Copyright (c) 2026 Ryan Lester. All rights reserved.
+
+Ansoff is free. You may download it, install it on your own devices, and use it
+for study, research, teaching and professional foresight work, at no cost.
+
+By installing or using Ansoff you agree to the following.
+
+1. What you may not do
+   You may not, and may not help or allow anyone else to:
+   a. copy, share, upload, sell, rent or otherwise distribute Ansoff or any part
+      of it, except by pointing people to the official download page
+      (github.com/Lesterhau/ansoff);
+   b. modify Ansoff, or make a derivative work, clone, port or other product
+      based on it, including its code, page designs, prompts, workflows,
+      wording or graphics;
+   c. reverse engineer, decompile, disassemble, unscramble, unpack or otherwise
+      try to recover Ansoff's source code, except to the limited extent the law
+      where you live expressly allows despite this restriction;
+   d. use Ansoff's code, prompts, text or output about how it works to build,
+      train or improve another product or AI model;
+   e. remove or change any copyright notice, this licence, or the update
+      signing in Ansoff; or
+   f. get around any technical measure in Ansoff, such as update signing or
+      tamper checks.
+
+2. Your own work belongs to you
+   The scans, signals, notes and exports you make with Ansoff are yours. Ansoff
+   keeps them on your device. Your API keys are stored encrypted on your device
+   and sent only to the service they belong to.
+
+3. Ownership
+   Ansoff is licensed, not sold. The author keeps all rights, title and
+   interest in Ansoff, including copyright in its code and design. Anything not
+   expressly allowed by this licence is reserved.
+
+4. Feedback
+   If you send ideas or feedback, the author may use them freely.
+
+5. Earlier versions
+   Versions of Ansoff and Foresight Scanner before 1.5.0 were published under
+   the MIT License. That licence still covers the copies of those versions that
+   people received at the time. It does not cover version 1.5.0 or later, or
+   any later change.
+
+6. No warranty
+   Ansoff is provided "as is", without warranty of any kind. The author is not
+   liable for any loss or damage arising from its use, to the fullest extent the
+   law allows. AI output can be wrong; check what matters.
+
+7. Ending this licence
+   This licence ends automatically if you break it. You must then delete every
+   copy of Ansoff you have.
+
+Questions: github.com/Lesterhau/ansoff
