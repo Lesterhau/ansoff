@@ -33,6 +33,14 @@ The app updates itself when a new version comes out.
 3. Open **Applications** and double-click **Ansoff**. The first time, your Mac will say it can't check the app for malicious software, because the app is new and not from a big company. Click **Done** (or **OK**).
 4. Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to the message about Ansoff. Confirm with your password if asked. You only do this once.
 
+**If your Mac says "Ansoff is damaged and can't be opened"**, the app isn't broken: that's how macOS treats a downloaded app that isn't from a registered Apple developer yet. Click **Cancel** (not Move to Trash), make sure Ansoff is in your **Applications** folder, then open **Terminal** (press Cmd+Space, type *Terminal*, press Return), paste this line and press Return:
+
+```
+xattr -cr /Applications/Ansoff.app
+```
+
+Nothing appears to happen; that's normal. Now double-click **Ansoff** again and it opens. You only do this once per download.
+
 On a Mac, download new versions from the links above when they come out.
 
 ## First time you open it: connect an AI
