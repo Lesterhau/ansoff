@@ -1,6 +1,6 @@
 # Ansoff for Windows and Mac: privacy policy
 
-_Draft for Ryan Lester to review. Effective date: the day the app is first published in the Microsoft Store._
+_Last updated: 14 December 2026._
 
 Ansoff is a horizon-scanning app for foresight work. It is built so that your research stays yours.
 
